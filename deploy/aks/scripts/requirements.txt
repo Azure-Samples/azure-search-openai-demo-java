@@ -338,7 +338,7 @@ pydantic-core==2.20.1
     # via pydantic
 pygments==2.18.0
     # via rich
-pyjwt==2.10.1
+pyjwt==2.15.0
     # via
     #   -r requirements.in
     #   msal
