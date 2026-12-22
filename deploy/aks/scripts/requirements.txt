@@ -412,7 +412,7 @@ typing-extensions==4.12.2
     #   opentelemetry-sdk
     #   pydantic
     #   pydantic-core
-urllib3==2.2.2
+urllib3==2.8.0
     # via requests
 uvicorn==0.30.6
     # via -r requirements.in
